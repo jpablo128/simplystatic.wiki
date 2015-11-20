@@ -1,3 +1,1 @@
-Welcome to the simplystatic wiki!
-
-testing...
+home
